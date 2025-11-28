@@ -1,0 +1,249 @@
+   /* Reset básico */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* Header */
+        header {
+            background-color: #000;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 20px;
+            height: 80px;
+        }
+
+        /* Contenedor izquierdo: logo + navbar */
+        .left-container {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+        }
+
+        .logo img {
+            height: 50px;
+            width: auto;
+        }
+
+        /* Navbar */
+        .nav-container {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .nav-container .title {
+            color: gold;
+            font-weight: bold;
+            font-size: 0.95em;
+            margin-bottom: 2px;
+        }
+
+        .nav-container .links {
+            display: flex;
+            gap: 15px;
+        }
+
+        .nav-container a {
+            color: white;
+            text-decoration: none;
+            font-size: 0.9em;
+        }
+
+        /* Spark: Flecha estilo boomerang */
+        .nav-container a.spark {
+            color: gray;
+            position: relative;
+            padding-right: 12px;
+        }
+
+        .nav-container a.spark::after {
+            content: "";
+            width: 7px;
+            height: 7px;
+            border-left: 2px solid gray;
+            border-bottom: 2px solid gray;
+            transform: rotate(-45deg);
+            position: absolute;
+            right: 0;
+            top: 4px;
+        }
+
+        /* Botones derecha */
+        .header-buttons {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .header-buttons button {
+            background-color: #1e1e1e;
+            color: white;
+            border: none;
+            padding: 14px 22px;
+            font-size: 1em;
+            cursor: pointer;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .header-buttons button:hover {
+            background-color: #333;
+        }
+
+        /* Flecha verde boomerang para CREATE */
+        .dropdown {
+            position: relative;
+            padding-right: 28px;
+        }
+
+        .dropdown::after {
+            content: "";
+            width: 8px;
+            height: 8px;
+            border-left: 2px solid #00ff00;
+            border-bottom: 2px solid #00ff00;
+            transform: rotate(-45deg);
+            position: absolute;
+            right: 7px;
+            top: 50%;
+            transform: translateY(-50%) rotate(-45deg);
+        }
+
+        .icon-search {
+            background: transparent !important;
+            border: none !important;
+            padding: 0;
+        }
+
+
+        .icon-search img {
+            height: 40px;
+            width: 40px;
+            filter: brightness(0.9);
+            cursor: pointer;
+        }
+
+
+
+        /* MAIN */
+        main {
+            flex: 1;
+            display: flex;
+            padding: 40px;
+            gap: 40px;
+            background: linear-gradient(to left, #010100, #33353d);
+            color: white;
+        }
+
+        .main-left {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .main-title {
+            font-weight: 400;
+            font-size: 2em;
+        }
+
+
+        .main-subtitle {
+            font-size: 1.7em;
+            margin-bottom: 25px;
+            color: #cccccc;
+        }
+
+        .main-buttons {
+            display: flex;
+            gap: 20px;
+        }
+
+        .main-buttons button {
+            font-size: 1.1em;
+            padding: 14px 28px;
+            font-weight: bold;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-green {
+            background-color: #00ff00;
+            color: #000;
+        }
+
+        .btn-green:hover {
+            background-color: #00cc00;
+        }
+
+        .btn-dark {
+            background-color: #1e1e1e;
+            color: white;
+        }
+
+        .btn-dark:hover {
+            background-color: #333;
+        }
+
+        .highlight {
+            font-weight: bold;
+        }
+
+
+        /* COLUMNA DERECHA */
+        .main-right {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .right-title {
+            font-size: 0.9em;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: white;
+        }
+
+        .right-image {
+            width: 100%;
+            flex-grow: 1;
+            border-radius: 5px;
+        }
+
+        /* FOOTER */
+        footer {
+            display: flex;
+            height: 50px;
+            background-color: #d0d0d0;
+        }
+
+        footer button {
+            flex: 1;
+            border: none;
+            background-color: #36383f;
+            color: white;
+            font-weight: 500;
+            cursor: pointer;
+            font-size: 1.3em;
+        }
+
+        footer button:hover {
+            background-color: #555;
+        }
+
+        .footer-bold {
+            font-weight: 700;
+        }
